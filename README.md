@@ -2,7 +2,7 @@
 
 A responsive front-end clone of the Myntra home page, built to practise HTML and CSS layout.
 
-**Live demo:** https://YOURNAME.github.io/myntra-clone/  *(replace after enabling GitHub Pages)*
+**Live demo:** https://yash-tayade6.github.io/Myntra_Clone/
 
 ## What it includes
 - Header with logo, navigation menu, search bar and profile / wishlist / bag icons
