@@ -1,6 +1,6 @@
 # Myntra Clone
 
-A responsive front-end clone of the Myntra home page, built to practise HTML and CSS layout.
+A front-end clone of the Myntra home page, built to practise HTML and CSS layout.
 
 **Live demo:** https://yash-tayade6.github.io/Myntra_Clone/
 
